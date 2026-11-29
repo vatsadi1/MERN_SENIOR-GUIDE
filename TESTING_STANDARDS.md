@@ -1,11 +1,3 @@
-Yeh raha **`TESTING_STANDARDS.md`** direct copy-paste format me.
-
-Aap seedhe is message ke niche **Copy** button dabakar isse copy kar
-sakte ho aur apne GitHub repository (`MERN_SENIOR-GUIDE`) me
-**`TESTING_STANDARDS.md`** naam se save kar sakte ho:
-
-------------------------------------------------------------------------
-
 # 🧪 Unit & Integration Testing Standards (Node.js Native Runner)
 
 > **Authoritative Playbook for Enterprise Backend Testing**\
